@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.8.3] — 2026-12-01
+
+### llama.cpp b12910 — 2026-12-01 (0.8.3)
+
+Agent: pin-bump workflow (`scripts/bump-llama-pin.sh`). Pin moves only; a reviewer completes this
+entry with the code changes the bump needed.
+
+- **llama.cpp b11820 → b12910** (`d77256999` → `6d0716cff`); vendor package
+  `1.1.0-b12910.g6d0716cff`.
+- **ggml `f1aa6a3` → `bb877c0`**, the revision b12910 synced; vendor package
+  `1.1.1-gbb877c0c5`.
+
 ## [0.8.2] — 2026-11-04
 
 ### Pin-bump pipeline and CI hardening — 2026-11-04 (0.8.2)

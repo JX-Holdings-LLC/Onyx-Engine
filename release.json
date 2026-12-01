@@ -3,15 +3,15 @@
   "apps": {
     "onyx-engine": {
       "title": "Onyx Engine",
-      "version": "0.8.2"
+      "version": "0.8.3"
     },
     "vendor-llama-cpp": {
       "title": "@jxburros/llama-cpp-source",
-      "version": "0.7.0-b11820.gd77256999.3"
+      "version": "1.1.0-b12910.g6d0716cff"
     },
     "vendor-ggml": {
       "title": "@jxburros/ggml-source",
-      "version": "0.27.0-gf1aa6a346.3"
+      "version": "1.1.1-gbb877c0c5"
     }
   }
 }
