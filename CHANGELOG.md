@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [0.8.3] — 2026-12-20
+
+Document single-model compatibility, decision calibration, cache isolation and performance checks.
+
 ## [0.8.2] — 2026-11-04
 
 ### Pin-bump pipeline and CI hardening — 2026-11-04 (0.8.2)
